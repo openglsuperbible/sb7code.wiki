@@ -1,1 +1,1 @@
-Have some notes from the book you'd like to share?  Link them here.
+Have some notes from the book you'd like to share?  Publish links to them here.

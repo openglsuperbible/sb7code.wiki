@@ -1,8 +1,8 @@
 Welcome to the sb7code wiki!
 
 Contents:
-* [[Notable-Forks]] lists forks of general interest.
-* [[Samples-Comments]] comments & questions about the examples.
-* [[Book-Comments]] comments & questions about the book.
-* [[Book-Errata]] lists errata found in the book.
-* [[Book-Notes]] links to notes people have taken on content in the book.
+* [[Notable-Forks]] - lists forks of general interest.
+* [[Samples-Comments]] - comments & questions about the examples.
+* [[Book-Comments]] - comments & questions about the book.
+* [[Book-Errata]] - lists errata found in the book.
+* [[Book-Notes]] - links to notes people have taken on content in the book.
